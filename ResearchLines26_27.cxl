@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmap xmlns:dcterms="http://purl.org/dc/terms/" xmlns="http://cmap.ihmc.us/xml/cmap/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
+    <res-meta>
+        <dc:title>ResearchLines26_27</dc:title>
+        <dc:creator>
+            <vcard:FN>John Morgan</vcard:FN>
+            <vcard:EMAIL>jmorgan3@uwf.edu</vcard:EMAIL>
+            <vcard:ORG>
+                <vcard:Orgname>uwf</vcard:Orgname>
+            </vcard:ORG>
+        </dc:creator>
+        <dc:contributor>
+            <vcard:FN>John Morgan</vcard:FN>
+            <vcard:EMAIL>jmorgan3@uwf.edu</vcard:EMAIL>
+            <vcard:ORG>
+                <vcard:Orgname>uwf</vcard:Orgname>
+            </vcard:ORG>
+        </dc:contributor>
+        <dcterms:rightsHolder>
+            <vcard:FN>John Morgan</vcard:FN>
+            <vcard:EMAIL>jmorgan3@uwf.edu</vcard:EMAIL>
+            <vcard:ORG>
+                <vcard:Orgname>uwf</vcard:Orgname>
+            </vcard:ORG>
+        </dcterms:rightsHolder>
+        <dcterms:created>2026-12-16T07:59:46-06:00</dcterms:created>
+        <dcterms:modified>2026-12-16T08:21:07-06:00</dcterms:modified>
+        <dc:language>en</dc:language>
+        <dc:format>x-cmap/x-storable</dc:format>
+        <dc:publisher>FIHMC CmapTools 6.04</dc:publisher>
+        <dc:extent>8874 bytes</dc:extent>
+        <dc:source>cmap:205414B8V-V455JQ-1:205414CYG-1QPJ73Z-Z:23B83YS1K-1RZNL31-93</dc:source>
+    </res-meta>
+    <map width="1158" height="542">
+        <concept-list>
+            <concept id="23B85LWW1-1PS196-1FL" label="public access"/>
+            <concept id="23B840LHZ-1K1CZXL-FV" label="viewsheds"/>
+            <concept id="23B8665PD-MQYL86-2C9" label="southeast ecosystems"/>
+            <concept id="23B83Z8GX-X65HQ9-9B" label="oblique field photography"/>
+            <concept id="23B873N83-29837FT-61V" label="360&#xb0; panoramic imagery"/>
+            <concept id="23B8420VN-N8MXQT-KG" label="property rights conflict "/>
+            <concept id="23B841HJ1-1WRN3Y9-HQ" label="crime investigation"/>
+            <concept id="23B85TQV7-1KRQCDK-1RD" label="Dissertation work"/>
+            <concept id="23B86K3J4-7V1SYD-3LS" label="next ISR PhD student"/>
+            <concept id="23B83ZFR0-27Y96Q8-DM" label="Wildfire Mapping"/>
+            <concept id="23B85GHP2-FQC8PT-10Q" label="multi-temporal satellite imagery"/>
+            <concept id="23B85FM4Q-10THZXL-Y1" label="burned areas"/>
+            <concept id="23B85T1VJ-25PY312-1QG" label="AI methods (e.g. CNN)"/>
+            <concept id="23B85P60L-1DYTTCQ-1KD" label="time geography"/>
+            <concept id="23B85ZRZD-23VNX64-20M" label="Co-Advising ISR PhD student with Brent"/>
+            <concept id="23B85VBCP-1HR2LJ8-1TD" label="Current work with students&#xa;e.g. OUR and Honors (VISTA)"/>
+            <concept id="23B875JGW-1QQ42SC-6H9" label="virtual tours (NPS)"/>
+            <concept id="23B85NR84-1SRK0BK-1HV" label="the challenge of mobility in crime mapping"/>
+        </concept-list>
+        <linking-phrase-list>
+            <linking-phrase id="23B874BKS-35FYJY-68C" label="to validate"/>
+            <linking-phrase id="23B8772VD-244RG1N-6SX" label="coalesced around"/>
+            <linking-phrase id="23B860K9Y-1LP1W5P-21V" label="led to"/>
+            <linking-phrase id="23B84LRXR-23NRKSC-QV" label="to study"/>
+            <linking-phrase id="23B86TXK3-JSTRP4-5BX" label="could &#xa;automate"/>
+            <linking-phrase id="23B86KLC7-C0P9F7-3MR" label="to fund"/>
+            <linking-phrase id="23B867GW1-10XD725-2KF" label="to segment"/>
+            <linking-phrase id="23B85V4KG-1FZNB30-1SH" label="looked at"/>
+            <linking-phrase id="23B865HLF-2B5ZWTZ-2BP" label="run through"/>
+            <linking-phrase id="23B867S3R-2G1TR6-2LQ" label="transfer to "/>
+            <linking-phrase id="23B85PXS7-21ZQZKF-1MC" label="to support"/>
+            <linking-phrase id="23B85PQXK-MQ6ZQG-1LD" label="rest on"/>
+            <linking-phrase id="23B876D39-4NLF74-6RD" label="to create"/>
+            <linking-phrase id="23B85LWW2-BNQMNC-1FP" label="to study"/>
+            <linking-phrase id="23B85W5NJ-1ZSV4CS-1WD" label="coalesced around"/>
+            <linking-phrase id="23B840LJ1-1D5JKCZ-FY" label="to validate "/>
+            <linking-phrase id="23B84LP27-1WF4GTV-Q4" label="to study"/>
+            <linking-phrase id="23B85GWJ1-1Z3506T-11B" label="uses"/>
+        </linking-phrase-list>
+        <connection-list>
+            <connection id="23B86KLC8-213JYWV-3MV" from-id="23B8665PD-MQYL86-2C9" to-id="23B86KLC7-C0P9F7-3MR"/>
+            <connection id="23B85PQXM-W75KZN-1LP" from-id="23B85PQXK-MQ6ZQG-1LD" to-id="23B85P60L-1DYTTCQ-1KD"/>
+            <connection id="23B85PXS9-15869LZ-1MN" from-id="23B85PXS7-21ZQZKF-1MC" to-id="23B841HJ1-1WRN3Y9-HQ"/>
+            <connection id="23B840LJ2-J6LTLW-G2" from-id="23B83Z8GX-X65HQ9-9B" to-id="23B840LJ1-1D5JKCZ-FY"/>
+            <connection id="23B867GW3-PWHZGW-2KQ" from-id="23B867GW1-10XD725-2KF" to-id="23B85FM4Q-10THZXL-Y1"/>
+            <connection id="23B874BKS-247N09P-68G" from-id="23B873N83-29837FT-61V" to-id="23B874BKS-35FYJY-68C"/>
+            <connection id="23B84LP28-2CFQ4DJ-Q7" from-id="23B840LHZ-1K1CZXL-FV" to-id="23B84LP27-1WF4GTV-Q4"/>
+            <connection id="23B876D3C-17XZ631-6RN" from-id="23B876D39-4NLF74-6RD" to-id="23B875JGW-1QQ42SC-6H9"/>
+            <connection id="23B85W5NL-2DLLVH9-1WH" from-id="23B85VBCP-1HR2LJ8-1TD" to-id="23B85W5NJ-1ZSV4CS-1WD"/>
+            <connection id="23B85PQXL-JG2F4R-1LH" from-id="23B85NR84-1SRK0BK-1HV" to-id="23B85PQXK-MQ6ZQG-1LD"/>
+            <connection id="23B85PXS9-RKGS7W-1MG" from-id="23B85P60L-1DYTTCQ-1KD" to-id="23B85PXS7-21ZQZKF-1MC"/>
+            <connection id="23B8772VF-1G760RQ-6T5" from-id="23B8772VD-244RG1N-6SX" to-id="23B873N83-29837FT-61V"/>
+            <connection id="23B85LWW4-18PYR2W-1FY" from-id="23B85LWW2-BNQMNC-1FP" to-id="23B85LWW1-1PS196-1FL"/>
+            <connection id="23B865HLG-V93MG1-2BS" from-id="23B85GHP2-FQC8PT-10Q" to-id="23B865HLF-2B5ZWTZ-2BP"/>
+            <connection id="23B840LJ2-8PZGH1-G8" from-id="23B840LJ1-1D5JKCZ-FY" to-id="23B840LHZ-1K1CZXL-FV"/>
+            <connection id="23B867S3S-1B0QNPX-2LT" from-id="23B85T1VJ-25PY312-1QG" to-id="23B867S3R-2G1TR6-2LQ"/>
+            <connection id="23B85V4KH-122H4LH-1SL" from-id="23B85TQV7-1KRQCDK-1RD" to-id="23B85V4KG-1FZNB30-1SH"/>
+            <connection id="23B867GW3-1NWLFCL-2KJ" from-id="23B85T1VJ-25PY312-1QG" to-id="23B867GW1-10XD725-2KF"/>
+            <connection id="23B85GWJ3-JSR9RT-11F" from-id="23B83ZFR0-27Y96Q8-DM" to-id="23B85GWJ1-1Z3506T-11B"/>
+            <connection id="23B84LRXS-14WTTB1-R3" from-id="23B84LRXR-23NRKSC-QV" to-id="23B8420VN-N8MXQT-KG"/>
+            <connection id="23B86TXK3-1Q6V7J3-5C0" from-id="23B85T1VJ-25PY312-1QG" to-id="23B86TXK3-JSTRP4-5BX"/>
+            <connection id="23B865HLG-XK26N6-2BY" from-id="23B865HLF-2B5ZWTZ-2BP" to-id="23B85T1VJ-25PY312-1QG"/>
+            <connection id="23B86KLC8-1ZFS2RG-3N1" from-id="23B86KLC7-C0P9F7-3MR" to-id="23B86K3J4-7V1SYD-3LS"/>
+            <connection id="23B85LWW3-43NK09-1FS" from-id="23B840LHZ-1K1CZXL-FV" to-id="23B85LWW2-BNQMNC-1FP"/>
+            <connection id="23B876D3B-1FDG29X-6RH" from-id="23B873N83-29837FT-61V" to-id="23B876D39-4NLF74-6RD"/>
+            <connection id="23B85W5NL-N11BPG-1WP" from-id="23B85W5NJ-1ZSV4CS-1WD" to-id="23B83Z8GX-X65HQ9-9B"/>
+            <connection id="23B85V4KH-1157WQC-1SS" from-id="23B85V4KG-1FZNB30-1SH" to-id="23B85NR84-1SRK0BK-1HV"/>
+            <connection id="23B860KB0-24GGT8B-224" from-id="23B860K9Y-1LP1W5P-21V" to-id="23B83ZFR0-27Y96Q8-DM"/>
+            <connection id="23B874BKS-1K2RXQ-68N" from-id="23B874BKS-35FYJY-68C" to-id="23B840LHZ-1K1CZXL-FV"/>
+            <connection id="23B860K9Z-15PNN2M-21Y" from-id="23B85ZRZD-23VNX64-20M" to-id="23B860K9Y-1LP1W5P-21V"/>
+            <connection id="23B86TXK4-10HM2Z8-5C5" from-id="23B86TXK3-JSTRP4-5BX" to-id="23B840LHZ-1K1CZXL-FV"/>
+            <connection id="23B867S3T-28LBCQ6-2LZ" from-id="23B867S3R-2G1TR6-2LQ" to-id="23B8665PD-MQYL86-2C9"/>
+            <connection id="23B8772VF-KLC68B-6T0" from-id="23B85VBCP-1HR2LJ8-1TD" to-id="23B8772VD-244RG1N-6SX"/>
+            <connection id="23B84LP28-153S15C-QF" from-id="23B84LP27-1WF4GTV-Q4" to-id="23B841HJ1-1WRN3Y9-HQ"/>
+            <connection id="23B85GWJ3-YJKC06-11M" from-id="23B85GWJ1-1Z3506T-11B" to-id="23B85GHP2-FQC8PT-10Q"/>
+            <connection id="23B84LRXS-23QQK1B-QY" from-id="23B840LHZ-1K1CZXL-FV" to-id="23B84LRXR-23NRKSC-QV"/>
+        </connection-list>
+        <concept-appearance-list>
+            <concept-appearance id="23B85LWW1-1PS196-1FL" x="630" y="408" width="95" height="28"/>
+            <concept-appearance id="23B840LHZ-1K1CZXL-FV" x="640" y="305" width="78" height="25"/>
+            <concept-appearance id="23B8665PD-MQYL86-2C9" x="1341" y="500" width="149" height="28"/>
+            <concept-appearance id="23B83Z8GX-X65HQ9-9B" x="640" y="202" width="170" height="28"/>
+            <concept-appearance id="23B873N83-29837FT-61V" x="848" y="203" width="164" height="27"/>
+            <concept-appearance id="23B8420VN-N8MXQT-KG" x="781" y="408" width="157" height="28"/>
+            <concept-appearance id="23B841HJ1-1WRN3Y9-HQ" x="492" y="408" width="131" height="27"/>
+            <concept-appearance id="23B85TQV7-1KRQCDK-1RD" x="400" y="100" width="122" height="25"/>
+            <concept-appearance id="23B86K3J4-7V1SYD-3LS" x="1345" y="589" width="146" height="25"/>
+            <concept-appearance id="23B83ZFR0-27Y96Q8-DM" x="1249" y="191" width="117" height="28"/>
+            <concept-appearance id="23B85GHP2-FQC8PT-10Q" x="1249" y="294" width="211" height="28"/>
+            <concept-appearance id="23B85FM4Q-10THZXL-Y1" x="1157" y="500" width="96" height="25"/>
+            <concept-appearance id="23B85T1VJ-25PY312-1QG" x="1248" y="397" width="155" height="28"/>
+            <concept-appearance id="23B85P60L-1DYTTCQ-1KD" x="400" y="305" width="111" height="28"/>
+            <concept-appearance id="23B85ZRZD-23VNX64-20M" x="1250" y="88" width="258" height="28"/>
+            <concept-appearance id="23B85VBCP-1HR2LJ8-1TD" x="743" y="83" width="196" height="42"/>
+            <concept-appearance id="23B875JGW-1QQ42SC-6H9" x="946" y="297" width="129" height="28"/>
+            <concept-appearance id="23B85NR84-1SRK0BK-1HV" x="400" y="202" width="274" height="28"/>
+        </concept-appearance-list>
+        <linking-phrase-appearance-list>
+            <linking-phrase-appearance id="23B874BKS-35FYJY-68C" x="763" y="251" width="66" height="11"/>
+            <linking-phrase-appearance id="23B8772VD-244RG1N-6SX" x="830" y="150" width="107" height="11"/>
+            <linking-phrase-appearance id="23B860K9Y-1LP1W5P-21V" x="1250" y="139" width="36" height="11"/>
+            <linking-phrase-appearance id="23B84LRXR-23NRKSC-QV" x="735" y="356" width="51" height="14"/>
+            <linking-phrase-appearance id="23B86TXK3-JSTRP4-5BX" x="983" y="384" width="60" height="26"/>
+            <linking-phrase-appearance id="23B86KLC7-C0P9F7-3MR" x="1344" y="544" width="45" height="11"/>
+            <linking-phrase-appearance id="23B867GW1-10XD725-2KF" x="1156" y="448" width="70" height="13"/>
+            <linking-phrase-appearance id="23B85V4KG-1FZNB30-1SH" x="400" y="150" width="58" height="11"/>
+            <linking-phrase-appearance id="23B865HLF-2B5ZWTZ-2BP" x="1249" y="345" width="74" height="14"/>
+            <linking-phrase-appearance id="23B867S3R-2G1TR6-2LQ" x="1341" y="448" width="70" height="11"/>
+            <linking-phrase-appearance id="23B85PXS7-21ZQZKF-1MC" x="401" y="356" width="64" height="13"/>
+            <linking-phrase-appearance id="23B85PQXK-MQ6ZQG-1LD" x="400" y="253" width="44" height="11"/>
+            <linking-phrase-appearance id="23B876D39-4NLF74-6RD" x="932" y="252" width="56" height="11"/>
+            <linking-phrase-appearance id="23B85LWW2-BNQMNC-1FP" x="659" y="356" width="51" height="14"/>
+            <linking-phrase-appearance id="23B85W5NJ-1ZSV4CS-1WD" x="640" y="150" width="107" height="11"/>
+            <linking-phrase-appearance id="23B840LJ1-1D5JKCZ-FY" x="640" y="253" width="70" height="11"/>
+            <linking-phrase-appearance id="23B84LP27-1WF4GTV-Q4" x="583" y="356" width="51" height="14"/>
+            <linking-phrase-appearance id="23B85GWJ1-1Z3506T-11B" x="1249" y="242" width="29" height="9"/>
+        </linking-phrase-appearance-list>
+        <connection-appearance-list>
+            <connection-appearance id="23B86KLC8-213JYWV-3MV" from-pos="center" to-pos="center"/>
+            <connection-appearance id="23B85PQXM-W75KZN-1LP" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B85PXS9-15869LZ-1MN" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B840LJ2-J6LTLW-G2" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B867GW3-PWHZGW-2KQ" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B874BKS-247N09P-68G" from-pos="center" to-pos="center" style="solid" arrowhead="no"/>
+            <connection-appearance id="23B84LP28-2CFQ4DJ-Q7" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B876D3C-17XZ631-6RN" from-pos="center" to-pos="center" style="solid" arrowhead="no"/>
+            <connection-appearance id="23B85W5NL-2DLLVH9-1WH" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B85PQXL-JG2F4R-1LH" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B85PXS9-RKGS7W-1MG" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B8772VF-1G760RQ-6T5" from-pos="center" to-pos="top" style="solid" arrowhead="no"/>
+            <connection-appearance id="23B85LWW4-18PYR2W-1FY" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B865HLG-V93MG1-2BS" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B840LJ2-8PZGH1-G8" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B867S3S-1B0QNPX-2LT" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B85V4KH-122H4LH-1SL" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B867GW3-1NWLFCL-2KJ" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B85GWJ3-JSR9RT-11F" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B84LRXS-14WTTB1-R3" from-pos="center" to-pos="top" type="straight"/>
+            <connection-appearance id="23B86TXK3-1Q6V7J3-5C0" from-pos="center" to-pos="center" style="dashed" arrowhead="no"/>
+            <connection-appearance id="23B865HLG-XK26N6-2BY" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B86KLC8-1ZFS2RG-3N1" from-pos="center" to-pos="top"/>
+            <connection-appearance id="23B85LWW3-43NK09-1FS" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B876D3B-1FDG29X-6RH" from-pos="center" to-pos="center" style="solid" arrowhead="no"/>
+            <connection-appearance id="23B85W5NL-N11BPG-1WP" from-pos="center" to-pos="top" type="straight"/>
+            <connection-appearance id="23B85V4KH-1157WQC-1SS" from-pos="center" to-pos="top" type="straight"/>
+            <connection-appearance id="23B860KB0-24GGT8B-224" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B874BKS-1K2RXQ-68N" from-pos="center" to-pos="center" style="solid" arrowhead="no"/>
+            <connection-appearance id="23B860K9Z-15PNN2M-21Y" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B86TXK4-10HM2Z8-5C5" from-pos="center" to-pos="right" style="dashed" arrowhead="no"/>
+            <connection-appearance id="23B867S3T-28LBCQ6-2LZ" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B8772VF-KLC68B-6T0" from-pos="center" to-pos="center" style="solid" arrowhead="no"/>
+            <connection-appearance id="23B84LP28-153S15C-QF" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B85GWJ3-YJKC06-11M" from-pos="center" to-pos="center" type="straight"/>
+            <connection-appearance id="23B84LRXS-23QQK1B-QY" from-pos="center" to-pos="center" type="straight"/>
+        </connection-appearance-list>
+        <style-sheet-list>
+            <style-sheet id="_Default_">
+                <map-style background-color="255,255,255,0"/>
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="237,244,246,255" background-image-style="full" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+                <linking-phrase-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="1" background-color="0,0,255,0" background-image-style="full" border-color="0,0,0,0" border-style="solid" border-thickness="1"
+                    border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none"/>
+                <connection-style color="0,0,0,255" style="solid" thickness="1" type="straight" arrowhead="if-to-concept-and-slopes-up"/>
+                <resource-style font-name="SanSerif" font-size="12" font-style="plain" font-color="0,0,0,255" background-color="192,192,192,255"/>
+            </style-sheet>
+            <style-sheet id="_LatestChanges_">
+                <connection-style style="solid" arrowhead="no"/>
+            </style-sheet>
+        </style-sheet-list>
+        <extra-graphical-properties-list>
+            <properties-list id="23B83YS1K-1RZNL31-93">
+                <property key="StyleSheetGroup_0" value="//*@!#$%%^&amp;*()() No Grouped StyleSheets @"/>
+            </properties-list>
+        </extra-graphical-properties-list>
+    </map>
+</cmap>
