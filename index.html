@@ -131,7 +131,7 @@
   <div class="tab">
     <button class="tablinks" data-tab="Home" onclick="openTab('Home')">Home</button>
     <button class="tablinks" data-tab="Viewsheds" onclick="openTab('Viewsheds')">Viewsheds &amp; VISTA</button>
-    <button class="tablinks" data-tab="SpatialAccess" onclick="openTab('SpatialAccess')">Public Access &amp; Property Rights</button>
+    <button class="tablinks" data-tab="SpatialAccess" onclick="openTab('SpatialAccess')">Coastal Access &amp; Land Use</button>
     <button class="tablinks" data-tab="SpatialCriminology" onclick="openTab('SpatialCriminology')">Crime Mapping &amp; Time Geography</button>
     <button class="tablinks" data-tab="DecisionScience" onclick="openTab('DecisionScience')">Bayesian Modeling &amp; Coastal Resilience</button>
     <button class="tablinks" data-tab="RemoteSensing" onclick="openTab('RemoteSensing')">GeoAI, Remote Sensing &amp; Geovisualization</button>
@@ -147,7 +147,7 @@
     </p>
     <p>
       My research centers on <strong>viewshed analysis</strong>: modeling what can be seen from a place, and how visibility shapes
-      <strong>public access</strong>, <strong>property rights conflict</strong>, and <strong>crime investigation</strong>.
+      <strong>public access</strong>, <strong>coastal land use</strong>, and <strong>crime investigation</strong>.
       Three threads feed that work. A <em>methods</em> thread runs from Bayesian networks, which I began integrating with GIS as a postdoc at NEMAC,
       to the AI methods I now apply to satellite imagery. A <em>field</em> thread, built with my students, uses 360&deg; panoramic imagery and
       oblique photography to validate viewsheds on the ground. A <em>theory</em> thread, going back to my dissertation on the challenge of
@@ -167,6 +167,17 @@
       </p>
     </div>
 
+    <div class="callout">
+      <h3 style="margin-top:0;">Current Research: GeoAI for Wildfire Damage Mapping</h3>
+      <p style="margin-bottom:0;">
+        With doctoral student Valeria Martin and Dr. Brent Venable in UWF's Intelligent Systems and Robotics program, I am developing
+        deep learning methods that classify wildfire damage from multi-temporal Sentinel-2 satellite imagery. The work has produced an
+        open benchmark dataset and results published through ACM SIGSPATIAL, SciPy, and <em>SN Computer Science</em>, and next steps
+        include extending the models to southeastern forest ecosystems.
+        <a href="#RemoteSensing" onclick="openTab('RemoteSensing'); return false;">More on GeoAI &rarr;</a>
+      </p>
+    </div>
+
     <div class="figure">
       <!-- Upload the concept map image to your pics folder with this name, or update the path -->
       <a href="https://jderekito.github.io/pics/research-concept-map.svg" target="_blank">
@@ -177,11 +188,11 @@
 
     <h3>Research Threads</h3>
     <ul class="threads">
-      <li><a href="#Viewsheds" onclick="openTab('Viewsheds'); return false;"><strong>Viewsheds &amp; VISTA</strong></a>: the hub. Modeling visibility, validating it with field imagery, and applying it to access, property, and safety questions.</li>
-      <li><a href="#SpatialAccess" onclick="openTab('SpatialAccess'); return false;"><strong>Public Access &amp; Property Rights</strong></a>: making GIS operational in legal geography; territoriality and access across Florida's beaches and public spaces.</li>
+      <li><a href="#Viewsheds" onclick="openTab('Viewsheds'); return false;"><strong>Viewsheds &amp; VISTA</strong></a>: the hub. Modeling visibility, validating it with field imagery, and applying it to questions of access, land use, and safety.</li>
+      <li><a href="#SpatialAccess" onclick="openTab('SpatialAccess'); return false;"><strong>Coastal Access &amp; Land Use</strong></a>: mapping public access and land use along Florida's beaches and public spaces.</li>
       <li><a href="#SpatialCriminology" onclick="openTab('SpatialCriminology'); return false;"><strong>Crime Mapping &amp; Time Geography</strong></a>: the challenge of mobility in crime mapping, and spatial tools that support crime investigation.</li>
       <li><a href="#DecisionScience" onclick="openTab('DecisionScience'); return false;"><strong>Bayesian Modeling &amp; Coastal Resilience</strong></a>: Bayesian networks integrated with GIS, applied to sea level rise, land use, and hurricane impacts.</li>
-      <li><a href="#RemoteSensing" onclick="openTab('RemoteSensing'); return false;"><strong>GeoAI, Remote Sensing &amp; Geovisualization</strong></a>: deep learning on multi-temporal satellite imagery for wildfire and illegal logging detection.</li>
+      <li><a href="#RemoteSensing" onclick="openTab('RemoteSensing'); return false;"><strong>GeoAI, Remote Sensing &amp; Geovisualization</strong></a>: deep learning on multi-temporal satellite imagery to classify wildfire damage and detect illegal logging.</li>
     </ul>
 
     <p>
@@ -194,7 +205,7 @@
       <a href="https://gistbok-topics.ucgis.org/DA-013" target="_blank">crime mapping</a>.
     </p>
     <p>
-      Prior to academia, I served in the military reserves and worked in systems engineering, web development, and GIS application development across private and public organizations.
+      Prior to academia, I served in the military reserves and worked in systems engineering, web development, and GIS application development across private and public organizations, including web GIS applications for the Florida Legislature.
     </p>
     <br>
     <div align="center">
@@ -218,15 +229,13 @@
   <!-- ============================== VISHEDS / VISTA (HUB) ============================== -->
   <div id="Viewsheds" class="tabcontent">
     <h2>Viewsheds &amp; VISTA</h2>
-    <p><em>Modeling visibility, validating it in the field, and applying it to questions of access, property, and safety</em></p>
+    <p><em>Modeling visibility, validating it in the field, and applying it to questions of access, land use, and safety</em></p>
 
     <div class="bridge">
       Viewshed analysis is where my research threads meet. I use viewsheds to study <strong>public access</strong>,
-      <strong>property rights conflict</strong>, and <strong>crime investigation</strong>. My work with students validates
+      <strong>coastal land use</strong>, and <strong>crime investigation</strong>. My work with students validates
       those models on the ground with <strong>360&deg; panoramic imagery</strong> and <strong>oblique field photography</strong>,
       and I am exploring how <strong>AI methods</strong> developed in my wildfire work could automate parts of the analysis.
-      The <em>territory</em> in VISTA also extends beyond the shoreline to electoral districts, building on my
-      <a href="#SpatialAccess" onclick="openTab('SpatialAccess'); return false;">redistricting work</a> with the Florida Legislature.
     </div>
 
     <h3>VISTA (Visibility In Space, Territory, and Access)</h3>
@@ -260,20 +269,20 @@
     </ol>
 
     <p class="related"><strong>Connects to:</strong>
-      <a href="#SpatialAccess" onclick="openTab('SpatialAccess'); return false;">Public Access &amp; Property Rights</a>
+      <a href="#SpatialAccess" onclick="openTab('SpatialAccess'); return false;">Coastal Access &amp; Land Use</a>
       <a href="#SpatialCriminology" onclick="openTab('SpatialCriminology'); return false;">Crime Mapping &amp; Time Geography</a>
       <a href="#RemoteSensing" onclick="openTab('RemoteSensing'); return false;">GeoAI &amp; Remote Sensing</a>
     </p>
   </div>
 
-  <!-- ============================== ACCESS / PROPERTY ============================== -->
+  <!-- ============================== ACCESS / LAND USE ============================== -->
   <div id="SpatialAccess" class="tabcontent">
-    <h2>Public Access, Property Rights &amp; Legal Geography</h2>
-    <p><em>Territorial access, public space, legal geographies of place, and how regulatory and environmental change reshapes opportunity across landscapes</em></p>
+    <h2>Coastal Access &amp; Land Use</h2>
+    <p><em>Public access, public space, and how land use and environmental change shape Florida's coastline</em></p>
 
     <div class="bridge">
-      This thread is about making GIS operational in legal geography. Viewsheds add a visual dimension to it: what the public can see,
-      reach, and claim along a shoreline, and where those claims collide with private property rights.
+      This thread maps how people reach and use the coastline, and how public and private land uses meet along it.
+      Viewsheds add a visual dimension: what can be seen from public spaces, and how that changes as the shoreline develops.
     </div>
 
     <ol>
@@ -289,17 +298,6 @@
       <li>Morgan, J. D. (2016). Mapping property rights tension for ecosystem services within coastal communities. Association of American Geographers (AAG), San Francisco, CA.</li>
       <li>Morgan, J. D. (2015). A Bayesian network approach to exploring coastal home values given hurricane evacuation zone change and the influence of coastal amenities. Southeast Division of the Association of American Geographers (SEDAAG), Pensacola, FL.</li>
       <li>Morgan, J. D. (2015). A Bayesian network approach to exploring coastal home values given hurricane evacuation zone change and the influence of coastal amenities. Seven Hills Regional User Group for GIS (SHRUG), Tallahassee, FL.</li>
-    </ol>
-    <h3>Redistricting</h3>
-    <p>
-      Electoral districts are another kind of territory. In 2010&ndash;2011 I spent over a year at the Florida Legislature building
-      MyDistrictBuilder, its online redistricting application, which led to a Body of Knowledge chapter and invited talks on the geography of redistricting.
-      I continue to use redistricting in my teaching and with master's capstone students, as part of the territory dimension of VISTA.
-    </p>
-    <ol>
-      <li>Morgan, J. D., &amp; Evans, J. (2018). Aggregation of spatial entities and legislative redistricting. <em>The Geographic Information Science &amp; Technology Body of Knowledge</em> (Q3 2018). UCGIS. <a class="pub-link" href="https://doi.org/10.22224/gistbok/2018.3.6" target="_blank">DOI</a></li>
-      <li>Morgan, J. D. (2019). Panel speaker: Geographic and historical perspectives on redistricting. <em>The Geography of Redistricting</em>. Harvard Center for Geographic Analysis, Cambridge, MA. <a class="pub-link" href="https://gis.harvard.edu/event/2019-cga-conference-redistricting" target="_blank">Event</a></li>
-      <li>Morgan, J. D. (2019). Panel speaker/hackathon participant: Austin Gerrymandering Workshop, a regional site for the Geometry of Redistricting workshop cycle. Austin, TX.</li>
     </ol>
     <h3>Related Media</h3>
     <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px;">
@@ -401,7 +399,7 @@
 
     <p class="related"><strong>Connects to:</strong>
       <a href="#RemoteSensing" onclick="openTab('RemoteSensing'); return false;">GeoAI &amp; Remote Sensing</a>
-      <a href="#SpatialAccess" onclick="openTab('SpatialAccess'); return false;">Public Access &amp; Property Rights</a>
+      <a href="#SpatialAccess" onclick="openTab('SpatialAccess'); return false;">Coastal Access &amp; Land Use</a>
     </p>
   </div>
 
@@ -411,8 +409,9 @@
     <p><em>Satellite imagery datasets, deep learning pipelines, wildfire and illegal logging detection, and geovisualization of complex spatial data</em></p>
 
     <div class="bridge">
-      Co-advising a doctoral student in UWF's Intelligent Systems and Robotics program with Dr. Brent Venable led to my wildfire mapping work:
-      running multi-temporal Sentinel-2 imagery through deep learning models (CNNs) to segment burned areas. Next steps include transferring
+      Co-advising doctoral student Valeria Martin in UWF's Intelligent Systems and Robotics program with Dr. Brent Venable led to my wildfire
+      mapping work: building Sentinel-2 benchmark datasets and running multi-temporal imagery through deep learning models (CNNs) to
+      detect fires and classify burned and damaged forest. Next steps include transferring
       these models to southeastern ecosystems and exploring how the same methods could help automate viewshed analysis.
       Alongside this, my geovisualization work focuses on communicating complex spatial data, including bivariate and multivariate map design.
     </div>
